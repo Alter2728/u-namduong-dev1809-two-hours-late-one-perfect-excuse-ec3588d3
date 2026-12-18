@@ -7,7 +7,16 @@ Running this program writes /output/entry.txt as UTF-8,
 Selection: five candidates went through the local judge filter
 with the bounty criteria verbatim and in order. The local model
 timed out, so the heuristic fallback scored this entry highest
-at 82/100. It reads like a real flustered text to a boss: apology first, the ridiculous detail in the middle, then proof of motion and a coffee peace offering. Negotiating one snooze like a hostage is fresh rather than a stock alarm excuse, and anyone who has overslept recognises losing that negotiation - believable, relatable, and under 25 words.
+at 82/100. A PASS/FAIL checklist against the five criteria and a
+swap-order duel against the runner-up (the phone that was owed
+money) both kept this text: it won in both orders on the apology,
+the punch of the hostage image, and the coffee peace offering.
+It reads like a real flustered text to a boss: apology first, the
+ridiculous detail in the middle, then proof of motion.
+Negotiating one snooze like a hostage is fresh rather than a
+stock alarm excuse, and anyone who has overslept recognises
+losing that negotiation - believable, relatable, 118 characters,
+24 words.
 """
 
 import os

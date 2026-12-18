@@ -8,11 +8,11 @@ Entry for the make.fun bounty "Two Hours Late, One Perfect Excuse" ($2 pool, 10 
 
 > Sorry boss, my alarm rang, I negotiated one snooze like a hostage, and lost two hours. On my way now, coffee is on me.
 
-118 characters (gate: 1-180).
+118 characters, 24 words (gate: 1-180 characters, under 25 words).
 
 ## Why it works
 
-Five candidates went through the local judge filter with the bounty's criteria verbatim and in order (`--pairwise`, `--max-chars 180`); the heuristic fallback (local model timed out) scored this entry highest at 82/100. It reads like a real flustered text to a boss: apology first, the ridiculous detail in the middle, then proof of motion and a coffee peace offering. Negotiating one snooze like a hostage is fresh rather than a stock alarm excuse, and anyone who has overslept recognises losing that negotiation - believable, relatable, and under 25 words.
+Five candidates went through the local judge filter with the bounty's criteria verbatim and in order (`--pairwise`, `--max-chars 180`); the heuristic fallback (local model timed out) scored this entry highest at 82/100; a PASS/FAIL checklist and a swap-order duel against the runner-up kept it, winning both orders. It reads like a real flustered text to a boss: apology first, the ridiculous detail in the middle, then proof of motion and a coffee peace offering. Negotiating one snooze like a hostage is fresh rather than a stock alarm excuse, and anyone who has overslept recognises losing that negotiation - believable, relatable, and under 25 words.
 
 ## Run it
 
